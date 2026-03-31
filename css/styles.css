@@ -1,0 +1,202 @@
+body{
+    background: #f6faf6;
+    padding: 40px 40px 40px 40px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.wrapper  {
+    background: #ffffff;
+    display: flex;
+    flex-direction: row-reverse;
+    width: 1200px;
+    margin: 0 auto;
+}
+
+/* Main content */
+
+.main-content{
+    padding-left: 80px;
+    padding-top: 40px;
+    padding-right: 40px;
+    padding-bottom: 880x;
+}
+
+/* Sidebar */
+
+.sidebar {
+    background:#ddfbe6;
+    width: 370px;
+    margin-bottom: 0px;
+}
+
+.sidebar-content{
+    padding-left: 40px;
+    padding-top: 0px;
+    padding-right: 40px;
+    box-sizing: border-box;
+}
+
+/* Team-container */
+
+.team-container{
+    margin-bottom: 40px;
+}
+
+.team-title{
+    font-weight: 700;
+    font-size: 22px;
+    color: #062d14;
+    line-height: normal;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.team-list{
+    padding-left: 16px;
+
+}
+
+.team-list-item{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    color: #1f1f1f;
+}
+
+/* Confidention container */
+
+.confidention-container{
+    margin-bottom: 40px;
+}
+
+.confidention-title{
+    font-weight: 700;
+        font-size: 22px;
+        color: #062d14;
+        line-height: normal;
+        margin-top: 0;
+        margin-bottom: 8px;
+}
+
+.confidention-title-item{
+    font-weight: 400;
+        font-size: 14px;
+        line-height: 24px;
+        color: #1f1f1f;
+}
+
+/* Main content */
+
+.name{
+    font-weight: 700;
+    font-size: 45px;
+    line-height: 55px;
+    color: #062d14;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.descr{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    color: #0e0e0e;
+}
+
+.info{
+    margin-bottom: 40px;
+}
+
+.link{
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 27px;
+    color: #062d14;
+    margin-top: 8px;
+    margin-bottom: 16px;
+}
+
+.link-item{
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 24px;
+        text-decoration-line: underline;
+        color: #25c258;
+        margin-bottom: 0px;
+        margin-left: 24px;
+}
+
+/* About bot */
+
+.about-bot-title{
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 27px;
+    color: #062d14;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.question{
+        font-weight: 700;
+        font-size: 18px;
+        line-height: 20px;
+        color: #186331;
+        margin-top: 0;
+        margin-bottom: 8px;
+}
+.answer{
+    padding-left: 16px;
+    font-family: "Montserrat",
+            sans-serif;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 171%;
+        color: #0e0e0e;
+        margin-bottom: 24px;
+}
+
+
+.about-bot-container{
+    margin-bottom: 12px;
+}
+
+.about-bot-section{
+    margin-bottom: 40px;
+}
+
+/* Tools */
+.tools-section{
+    margin-bottom: 24px;
+}
+
+.tools-title{
+font-weight: 700;
+font-size: 22px;
+line-height: 27px;
+color: #062d14;
+margin-top: 0;
+margin-bottom: 16px;
+}
+
+.tools-container{
+    margin-top: 12px;
+}
+
+.tools{
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 15px;
+    color: #0e0e0e;
+    margin-bottom: 24px;
+    margin-left: 24px;
+}
+
+.separator{
+color:#636363;
+}
+
+.tools-name{
+    color: #186331;
+    font-weight: 700;
+}
